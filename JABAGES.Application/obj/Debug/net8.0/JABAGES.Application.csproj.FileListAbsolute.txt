@@ -1,0 +1,15 @@
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\bin\Debug\net8.0\JABAGES.Application.deps.json
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\bin\Debug\net8.0\JABAGES.Application.dll
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\bin\Debug\net8.0\JABAGES.Application.pdb
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\bin\Debug\net8.0\JABAGES.Domain.dll
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\bin\Debug\net8.0\JABAGES.Domain.pdb
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\JABAGES.Application.csproj.AssemblyReference.cache
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\JABAGES.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\JABAGES.Application.AssemblyInfoInputs.cache
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\JABAGES.Application.AssemblyInfo.cs
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\JABAGES.Application.csproj.CoreCompileInputs.cache
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\JABAGES..892A41C2.Up2Date
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\JABAGES.Application.dll
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\refint\JABAGES.Application.dll
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\JABAGES.Application.pdb
+C:\Josue\Desarrollos\JABAGES\JABAGES.Application\obj\Debug\net8.0\ref\JABAGES.Application.dll

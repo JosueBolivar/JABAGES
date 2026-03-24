@@ -1,0 +1,35 @@
+﻿@model List<JABAGES.Web.Models.EmpleadoViewModel>
+@{
+    ViewData["Title"] = "Empleados";
+}
+@{
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="fw-bold">Gestión de Empleados</h2>
+        <a asp-action="Create" class="btn btn-primary">
+            + Nuevo Empleado
+        </a>
+    </div>
+
+    <table class="table table-hover table-striped shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Nombre</th>
+                <th>Salario</th>
+                <th class="text-center">Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var emp in Model)
+            {
+                <tr>
+                    <td>@emp.Nombre</td>
+                    <td>$ @emp.Salario</td>
+                    <td class="text-center">
+                        <a asp-action="Edit" asp-route-id="@emp.Id" class="btn btn-warning btn-sm">Editar</a>
+                        <a asp-action="Delete" asp-route-id="@emp.Id" class="btn btn-danger btn-sm">Eliminar</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

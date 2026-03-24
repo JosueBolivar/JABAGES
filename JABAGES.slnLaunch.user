@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "JABAGES.Api\\JABAGES.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "JABAGES.Web\\JABAGES.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

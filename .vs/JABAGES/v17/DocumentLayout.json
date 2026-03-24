@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Josue\\Desarrollos\\JABAGES\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3FFC81-2886-497F-B4D6-11D9EDD7E54E}|JABAGES.Web\\JABAGES.Web.csproj|c:\\josue\\desarrollos\\jabages\\jabages.web\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3FFC81-2886-497F-B4D6-11D9EDD7E54E}|JABAGES.Web\\JABAGES.Web.csproj|solutionrelative:jabages.web\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9FDB9E-45C3-40F6-BD83-7544A6A0E847}|JABAGES.Api\\JABAGES.Api.csproj|c:\\josue\\desarrollos\\jabages\\jabages.api\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D9FDB9E-45C3-40F6-BD83-7544A6A0E847}|JABAGES.Api\\JABAGES.Api.csproj|solutionrelative:jabages.api\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "C:\\Josue\\Desarrollos\\JABAGES\\JABAGES.Web\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "JABAGES.Web\\Controllers\\EmpleadoController.cs",
+              "ToolTip": "C:\\Josue\\Desarrollos\\JABAGES\\JABAGES.Web\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "JABAGES.Web\\Controllers\\EmpleadoController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwD4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T14:53:51.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "C:\\Josue\\Desarrollos\\JABAGES\\JABAGES.Api\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "JABAGES.Api\\Controllers\\EmpleadoController.cs",
+              "ToolTip": "C:\\Josue\\Desarrollos\\JABAGES\\JABAGES.Api\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "JABAGES.Api\\Controllers\\EmpleadoController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwEQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T14:10:57.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

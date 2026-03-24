@@ -1,0 +1,6 @@
+@JABAGES.Api_HostAddress = http://localhost:5125
+
+GET {{JABAGES.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
